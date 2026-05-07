@@ -1,0 +1,1 @@
+# Sarcina-individuala.1SDA
